@@ -6,6 +6,14 @@
 <description>Her gün RSS kaynaklarından derlenen AI haber özeti.</description>
 
 <item>
+<title>AI Haber Özeti — 2026-12-07</title>
+<link>https://intrapis.github.io/ainews/d/2026-12-07/</link>
+<guid>https://intrapis.github.io/ainews/d/2026-12-07/</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 GMT</pubDate>
+<description>[AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-p</description>
+</item>
+
+<item>
 <title>AI Haber Özeti — 2026-12-06</title>
 <link>https://intrapis.github.io/ainews/d/2026-12-06/</link>
 <guid>https://intrapis.github.io/ainews/d/2026-12-06/</guid>
@@ -107,14 +115,6 @@
 <guid>https://intrapis.github.io/ainews/d/2026-11-23/</guid>
 <pubDate>Mon, 23 Nov 2026 06:00:00 GMT</pubDate>
 <description>[A legendary philosopher isn’t buying Anthropic’s consciousness argument](https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-conscio</description>
-</item>
-
-<item>
-<title>AI Haber Özeti — 2026-11-22</title>
-<link>https://intrapis.github.io/ainews/d/2026-11-22/</link>
-<guid>https://intrapis.github.io/ainews/d/2026-11-22/</guid>
-<pubDate>Sun, 22 Nov 2026 06:00:00 GMT</pubDate>
-<description>[Governors Call for AI Action - National Governors Association](https://news.google.com/rss/articles/CBMieEFVX3lxTE1yZXg5WDY4SmNtYnJudFV2dm9TWlExRUhZc3ZxVlo2RE0wZlVpY201d2E1SmRCZmJ</description>
 </item>
 </channel>
 </rss>
