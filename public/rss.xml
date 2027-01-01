@@ -6,6 +6,14 @@
 <description>Her gün RSS kaynaklarından derlenen AI haber özeti.</description>
 
 <item>
+<title>AI Haber Özeti — 2027-01-01</title>
+<link>https://intrapis.github.io/ainews/d/2027-01-01/</link>
+<guid>https://intrapis.github.io/ainews/d/2027-01-01/</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 GMT</pubDate>
+<description>[Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&amp;apos;s Open Data](https://huggingface.co/blog/agentic-resource-discovery)</description>
+</item>
+
+<item>
 <title>AI Haber Özeti — 2026-12-31</title>
 <link>https://intrapis.github.io/ainews/d/2026-12-31/</link>
 <guid>https://intrapis.github.io/ainews/d/2026-12-31/</guid>
@@ -107,14 +115,6 @@
 <guid>https://intrapis.github.io/ainews/d/2026-12-18/</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
 <description>[Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help - Tom&#39;s Hardware](https://news.google.com/rss/articles/CBMizAJBVV95cUxOdmRnRmpjelVaU3RHdks</description>
-</item>
-
-<item>
-<title>AI Haber Özeti — 2026-12-17</title>
-<link>https://intrapis.github.io/ainews/d/2026-12-17/</link>
-<guid>https://intrapis.github.io/ainews/d/2026-12-17/</guid>
-<pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
-<description>[Focus: Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy - Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHM5eWlGX2o4RU9vcW9kS2hkVU</description>
 </item>
 </channel>
 </rss>
